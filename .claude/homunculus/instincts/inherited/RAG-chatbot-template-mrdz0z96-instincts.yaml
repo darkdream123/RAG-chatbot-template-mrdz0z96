@@ -1,0 +1,259 @@
+# Instincts generated from https://github.com/darkdream123/RAG-chatbot-template-mrdz0z96
+# Generated: 2026-07-15T17:21:34.594Z
+# Version: 2.0
+# NOTE: This file supplements (does not replace) any existing curated instincts.
+# High-confidence manually curated instincts should be preserved alongside these.
+
+---
+id: RAG-chatbot-template-mrdz0z96-commit-length
+trigger: "when writing a commit message"
+confidence: 0.6
+domain: git
+source: repo-analysis
+source_repo: https://github.com/darkdream123/RAG-chatbot-template-mrdz0z96
+---
+
+# RAG Chatbot Template Mrdz0z96 Commit Length
+
+## Action
+
+Write moderate-length commit messages (~64 characters)
+
+## Evidence
+
+- Average commit message length: 64 chars
+- Based on 1 commits
+
+---
+id: RAG-chatbot-template-mrdz0z96-naming-files
+trigger: "when creating a new file"
+confidence: 0.8
+domain: code-style
+source: repo-analysis
+source_repo: https://github.com/darkdream123/RAG-chatbot-template-mrdz0z96
+---
+
+# RAG Chatbot Template Mrdz0z96 Naming Files
+
+## Action
+
+Use camelCase naming convention
+
+## Evidence
+
+- Analyzed file naming patterns in repository
+- Dominant pattern: camelCase
+
+---
+id: RAG-chatbot-template-mrdz0z96-import-relative
+trigger: "when importing modules"
+confidence: 0.75
+domain: code-style
+source: repo-analysis
+source_repo: https://github.com/darkdream123/RAG-chatbot-template-mrdz0z96
+---
+
+# RAG Chatbot Template Mrdz0z96 Import Relative
+
+## Action
+
+Use relative imports for project files
+
+## Evidence
+
+- Import analysis shows relative import pattern
+- Example: import { x } from '../lib/x'
+
+---
+id: RAG-chatbot-template-mrdz0z96-export-style
+trigger: "when exporting from a module"
+confidence: 0.7
+domain: code-style
+source: repo-analysis
+source_repo: https://github.com/darkdream123/RAG-chatbot-template-mrdz0z96
+---
+
+# RAG Chatbot Template Mrdz0z96 Export Style
+
+## Action
+
+Prefer named exports
+
+## Evidence
+
+- Export pattern analysis
+- Dominant style: named
+
+---
+id: RAG-chatbot-template-mrdz0z96-test-separate
+trigger: "when writing tests"
+confidence: 0.8
+domain: testing
+source: repo-analysis
+source_repo: https://github.com/darkdream123/RAG-chatbot-template-mrdz0z96
+---
+
+# RAG Chatbot Template Mrdz0z96 Test Separate
+
+## Action
+
+Place tests in the tests/ or __tests__/ directory, mirroring src structure
+
+## Evidence
+
+- Separate test directory pattern detected
+- Tests live in dedicated test folders
+
+---
+id: rag-chatbot-template-mrdz0z96-instinct-file-naming
+trigger: "When creating a new file"
+confidence: 0.9
+domain: code-style
+source: repo-analysis
+source_repo: darkdream123/RAG-chatbot-template-mrdz0z96
+---
+
+# Rag Chatbot Template Mrdz0z96 Instinct File Naming
+
+## Action
+
+Name the file using camelCase
+
+## Evidence
+
+- Pattern in namingConventions.files: camelCase
+
+---
+id: rag-chatbot-template-mrdz0z96-instinct-function-naming
+trigger: "When defining a new function"
+confidence: 0.9
+domain: code-style
+source: repo-analysis
+source_repo: darkdream123/RAG-chatbot-template-mrdz0z96
+---
+
+# Rag Chatbot Template Mrdz0z96 Instinct Function Naming
+
+## Action
+
+Name the function using camelCase
+
+## Evidence
+
+- Pattern in namingConventions.functions: camelCase
+
+---
+id: rag-chatbot-template-mrdz0z96-instinct-class-naming
+trigger: "When defining a new class"
+confidence: 0.9
+domain: code-style
+source: repo-analysis
+source_repo: darkdream123/RAG-chatbot-template-mrdz0z96
+---
+
+# Rag Chatbot Template Mrdz0z96 Instinct Class Naming
+
+## Action
+
+Name the class using PascalCase
+
+## Evidence
+
+- Pattern in namingConventions.classes: PascalCase
+
+---
+id: rag-chatbot-template-mrdz0z96-instinct-constant-naming
+trigger: "When defining a new constant"
+confidence: 0.9
+domain: code-style
+source: repo-analysis
+source_repo: darkdream123/RAG-chatbot-template-mrdz0z96
+---
+
+# Rag Chatbot Template Mrdz0z96 Instinct Constant Naming
+
+## Action
+
+Name the constant using SCREAMING_SNAKE_CASE
+
+## Evidence
+
+- Pattern in namingConventions.constants: SCREAMING_SNAKE_CASE
+
+---
+id: rag-chatbot-template-mrdz0z96-instinct-import-style
+trigger: "When importing modules"
+confidence: 0.8
+domain: code-style
+source: repo-analysis
+source_repo: darkdream123/RAG-chatbot-template-mrdz0z96
+---
+
+# Rag Chatbot Template Mrdz0z96 Instinct Import Style
+
+## Action
+
+Use relative import paths
+
+## Evidence
+
+- Pattern in importStyle: relative
+
+---
+id: rag-chatbot-template-mrdz0z96-instinct-export-style
+trigger: "When exporting modules or functions"
+confidence: 0.8
+domain: code-style
+source: repo-analysis
+source_repo: darkdream123/RAG-chatbot-template-mrdz0z96
+---
+
+# Rag Chatbot Template Mrdz0z96 Instinct Export Style
+
+## Action
+
+Use named exports
+
+## Evidence
+
+- Pattern in exportStyle: named
+
+---
+id: rag-chatbot-template-mrdz0z96-instinct-commit-format
+trigger: "When writing a commit message"
+confidence: 0.7
+domain: git
+source: repo-analysis
+source_repo: darkdream123/RAG-chatbot-template-mrdz0z96
+---
+
+# Rag Chatbot Template Mrdz0z96 Instinct Commit Format
+
+## Action
+
+Use a freeform commit message without a required prefix
+
+## Evidence
+
+- Pattern in commits.type: freeform
+- Example: 'Bump the npm_and_yarn group across 4 directories with 14 updates'
+
+---
+id: rag-chatbot-template-mrdz0z96-instinct-test-location
+trigger: "When adding new tests"
+confidence: 0.8
+domain: testing
+source: repo-analysis
+source_repo: darkdream123/RAG-chatbot-template-mrdz0z96
+---
+
+# Rag Chatbot Template Mrdz0z96 Instinct Test Location
+
+## Action
+
+Place tests in a separate directory from source code
+
+## Evidence
+
+- Pattern in architecture.testLocation: separate
+
