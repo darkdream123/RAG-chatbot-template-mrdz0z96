@@ -1,0 +1,6 @@
+interface:
+  display_name: "RAG Chatbot Template Mrdz0z96"
+  short_description: "Repo-specific patterns and workflows for RAG-chatbot-template-mrdz0z96"
+  default_prompt: "Use the RAG-chatbot-template-mrdz0z96 repo skill to follow existing architecture, testing, and workflow conventions."
+policy:
+  allow_implicit_invocation: true
